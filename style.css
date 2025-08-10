@@ -1,0 +1,59 @@
+.parent{
+    padding: none;
+    margin: none;
+    background-image: linear-gradient( to right, rgb(36, 36, 109), rgb(5, 3, 44));
+    background-repeat: no-repeat;
+}
+.nav-item {
+    font-family: 'Josefin Sans', sans-serif;
+    padding: 4px 4px;
+    margin: 30px 4px;
+    color: rgb(255, 255, 255);
+    position: relative; 
+    transition: color 0.6s ease;
+}
+.nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0; 
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+.nav-item:hover::after {
+    width: 100%;
+}
+/* yahan mera pehla div hay */
+.container{
+    margin: none;
+    padding: 200px 30px;
+    /* border: 1px solid red; */
+    background-size: 900px 500px;
+    background-image: url(hero-img.png.webp);
+    background-position: 280px center;
+    background-repeat: no-repeat;
+}
+.container > h1{
+    font-size: 60px;
+}
+.container > button{
+    background-image: linear-gradient(rgb(255, 126, 75), rgb(255, 32, 106));
+    padding: 15px;
+    border-radius: 90px;
+    transition: 0.1s ease;
+}
+.container > button:hover{
+    background-image: linear-gradient(rgb(255, 32, 106), rgb(255, 81, 75));
+}
+/* second div */
+.sec-div{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 12px;
+    font-family: 'Josefin Sans', sans-serif;
+}
